@@ -79,6 +79,8 @@ def invoke_agentcore(prompt: str) -> str:
 
     import re
 
+import utils.transport
+import utils.session
     def extract_text(obj) -> str:
         """Recursively extract text from AgentCore response."""
         if isinstance(obj, str):

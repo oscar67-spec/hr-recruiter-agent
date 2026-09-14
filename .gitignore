@@ -1,6 +1,4 @@
 # Secrets
-.env
-.env.local
 *.env
 
 # Python
@@ -21,7 +19,6 @@ slack_lambda/*.zip
 agentcore/.cli/
 
 # IDE
-.vscode/
 .idea/
 
 # OS
@@ -33,3 +30,4 @@ temp_auto_push.bat
 temp_interactive_push.bat
 
 AGENT.md
+config.bat
