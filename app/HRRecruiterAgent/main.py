@@ -40,6 +40,8 @@ from strands import Agent  # type: ignore[import]
 from agent import build_agent
 from memory_manager import retrieve_context, save_turn
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 app = BedrockAgentCoreApp()
